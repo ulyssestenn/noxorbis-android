@@ -1,0 +1,1237 @@
+{
+  "ESO056-115": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M45": {
+    "eye": "A compact group of stars: the brightest Pleiades members are individually visible when conditions allow.",
+    "binoculars": "A sparkling group of individual stars. A wide binocular view suits this large cluster particularly well.",
+    "telescope": "Many individual stars. Use a low-power, wide-field eyepiece; the whole cluster may not fit in one view. Photographic nebulosity is much harder to see."
+  },
+  "IC 2602": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 292": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "IC 2391": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 1980": {
+    "eye": "A small grouping or faint patch; any surrounding nebulosity is harder to distinguish than the brightest stars.",
+    "binoculars": "A group of stars, possibly with a faint surrounding glow. The stars are usually easier than the nebulosity.",
+    "telescope": "Individual stars with a possible pale surrounding glow. Moonlight and local sky brightness can hide the nebulosity."
+  },
+  "NGC 6231": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 3372": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 3532": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M44": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M7": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M31": {
+    "eye": "A faint, diffuse patch of light; its spiral structure is not a naked-eye sight.",
+    "binoculars": "An elongated, gray glow with a brighter central region. The faint outer galaxy can be much larger than the part you notice first.",
+    "telescope": "A gray central glow, with fainter surrounding light under good skies. Use low power for context; do not expect the colorful spiral seen in photographs."
+  },
+  "Cl399": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 869": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2516": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 884": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "IC 4592": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 2232": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2264": {
+    "eye": "A small grouping or faint patch; any surrounding nebulosity is harder to distinguish than the brightest stars.",
+    "binoculars": "A group of stars, possibly with a faint surrounding glow. The stars are usually easier than the nebulosity.",
+    "telescope": "Individual stars with a possible pale surrounding glow. Moonlight and local sky brightness can hide the nebulosity."
+  },
+  "M42": {
+    "eye": "A small grouping or faint patch; any surrounding nebulosity is harder to distinguish than the brightest stars.",
+    "binoculars": "A group of stars, possibly with a faint surrounding glow. The stars are usually easier than the nebulosity.",
+    "telescope": "Individual stars with a possible pale surrounding glow. Moonlight and local sky brightness can hide the nebulosity."
+  },
+  "NGC 7000": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 104": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "NGC 2362": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "IC 4665": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M6": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 1981": {
+    "eye": "A small grouping or faint patch; any surrounding nebulosity is harder to distinguish than the brightest stars.",
+    "binoculars": "A group of stars, possibly with a faint surrounding glow. The stars are usually easier than the nebulosity.",
+    "telescope": "Individual stars with a possible pale surrounding glow. Moonlight and local sky brightness can hide the nebulosity."
+  },
+  "NGC 3114": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 4755": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "IC 2581": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M47": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "IC 2944": {
+    "eye": "A small grouping or faint patch; any surrounding nebulosity is harder to distinguish than the brightest stars.",
+    "binoculars": "A group of stars, possibly with a faint surrounding glow. The stars are usually easier than the nebulosity.",
+    "telescope": "Individual stars with a possible pale surrounding glow. Moonlight and local sky brightness can hide the nebulosity."
+  },
+  "M24": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M41": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "IC 2395": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "IC 4756": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M25": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M39": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6530": {
+    "eye": "A small grouping or faint patch; any surrounding nebulosity is harder to distinguish than the brightest stars.",
+    "binoculars": "A group of stars, possibly with a faint surrounding glow. The stars are usually easier than the nebulosity.",
+    "telescope": "Individual stars with a possible pale surrounding glow. Moonlight and local sky brightness can hide the nebulosity."
+  },
+  "NGC 6633": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "IC 4605": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 2547": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 3293": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2239": {
+    "eye": "A small grouping or faint patch; any surrounding nebulosity is harder to distinguish than the brightest stars.",
+    "binoculars": "A group of stars, possibly with a faint surrounding glow. The stars are usually easier than the nebulosity.",
+    "telescope": "Individual stars with a possible pale surrounding glow. Moonlight and local sky brightness can hide the nebulosity."
+  },
+  "M10": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "NGC 1499": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "IC 4604": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "M35": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6025": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6397": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M34": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6871": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 3766": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 5138": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 5139": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M4": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "NGC 2281": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6087": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6281": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M23": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 5662": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6374": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M19": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M37": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 5460": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6067": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 7686": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2808": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "NGC 752": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M14": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M33": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M11": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M13": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M48": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M8": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 1788": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 2477": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6124": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M21": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M50": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2169": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 5281": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6250": {
+    "eye": "A small grouping or faint patch; any surrounding nebulosity is harder to distinguish than the brightest stars.",
+    "binoculars": "A group of stars, possibly with a faint surrounding glow. The stars are usually easier than the nebulosity.",
+    "telescope": "Individual stars with a possible pale surrounding glow. Moonlight and local sky brightness can hide the nebulosity."
+  },
+  "M5": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "IC 4703": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "M16": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "M36": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2238": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 2301": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 3228": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 5316": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6322": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6605": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M12": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "IC 1287": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "M46": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M71": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "NGC 1746": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2669": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 7160": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M22": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M93": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 1545": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M2": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "NGC 6752": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M15": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "NGC 2546": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 5617": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6940": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M3": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M38": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 1528": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 1647": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 1662": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 457": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6242": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 7243": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M55": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "IC 1805": {
+    "eye": "A small grouping or faint patch; any surrounding nebulosity is harder to distinguish than the brightest stars.",
+    "binoculars": "A group of stars, possibly with a faint surrounding glow. The stars are usually easier than the nebulosity.",
+    "telescope": "Individual stars with a possible pale surrounding glow. Moonlight and local sky brightness can hide the nebulosity."
+  },
+  "IC 1848": {
+    "eye": "A small grouping or faint patch; any surrounding nebulosity is harder to distinguish than the brightest stars.",
+    "binoculars": "A group of stars, possibly with a faint surrounding glow. The stars are usually easier than the nebulosity.",
+    "telescope": "Individual stars with a possible pale surrounding glow. Moonlight and local sky brightness can hide the nebulosity."
+  },
+  "NGC 129": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2354": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2520": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2539": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 5822": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 654": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6604": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M92": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "NGC 362": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M29": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 1444": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 3572": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6169": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 1027": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 1342": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2129": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2343": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2423": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 3324": {
+    "eye": "A small grouping or faint patch; any surrounding nebulosity is harder to distinguish than the brightest stars.",
+    "binoculars": "A group of stars, possibly with a faint surrounding glow. The stars are usually easier than the nebulosity.",
+    "telescope": "Individual stars with a possible pale surrounding glow. Moonlight and local sky brightness can hide the nebulosity."
+  },
+  "NGC 6167": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6709": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 7789": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6164": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 6165": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 2175": {
+    "eye": "A small grouping or faint patch; any surrounding nebulosity is harder to distinguish than the brightest stars.",
+    "binoculars": "A group of stars, possibly with a faint surrounding glow. The stars are usually easier than the nebulosity.",
+    "telescope": "Individual stars with a possible pale surrounding glow. Moonlight and local sky brightness can hide the nebulosity."
+  },
+  "NGC 6811": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "IC 4651": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M18": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M28": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M52": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M67": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 1502": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2439": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 4609": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M81": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "NGC 5986": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M17": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 1582": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 1807": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 1857": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 1973": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 1975": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 225": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2571": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 6960": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 6992": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 6995": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 7063": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M30": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M83": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M80": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M62": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M103": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M27": {
+    "eye": "A very faint compact patch, generally requiring optical aid rather than the unaided eye.",
+    "binoculars": "A tiny hazy or star-like point; it may be difficult to distinguish from surrounding stars.",
+    "telescope": "A small disk or compact patch. Internal structure varies by object and may require more magnification and steadier air."
+  },
+  "NGC 253": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M54": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M53": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M101": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M68": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M40": {
+    "eye": "A single-looking point or close pair, depending on the stars' separation and brightness.",
+    "binoculars": "A pair of points if they are separated enough for these binoculars; a close pair can still look like one star.",
+    "telescope": "A pair of points if their separation, brightness and atmospheric steadiness allow them to be resolved."
+  },
+  "M78": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "NGC 7009": {
+    "eye": "A very faint compact patch, generally requiring optical aid rather than the unaided eye.",
+    "binoculars": "A tiny hazy or star-like point; it may be difficult to distinguish from surrounding stars.",
+    "telescope": "A small disk or compact patch. Internal structure varies by object and may require more magnification and steadier air."
+  },
+  "M32": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M110": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M79": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "NGC 6543": {
+    "eye": "A very faint compact patch, generally requiring optical aid rather than the unaided eye.",
+    "binoculars": "A tiny hazy or star-like point; it may be difficult to distinguish from surrounding stars.",
+    "telescope": "A small disk or compact patch. Internal structure varies by object and may require more magnification and steadier air."
+  },
+  "M94": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M75": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M49": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M82": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "NGC 7662": {
+    "eye": "A very faint compact patch, generally requiring optical aid rather than the unaided eye.",
+    "binoculars": "A tiny hazy or star-like point; it may be difficult to distinguish from surrounding stars.",
+    "telescope": "A small disk or compact patch. Internal structure varies by object and may require more magnification and steadier air."
+  },
+  "M69": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M51": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M1": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "M56": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M9": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M20": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "M64": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M104": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M63": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M60": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M57": {
+    "eye": "A very faint compact patch, generally requiring optical aid rather than the unaided eye.",
+    "binoculars": "A tiny hazy or star-like point; it may be difficult to distinguish from surrounding stars.",
+    "telescope": "A small disk or compact patch. Internal structure varies by object and may require more magnification and steadier air."
+  },
+  "NGC 6826": {
+    "eye": "A very faint compact patch, generally requiring optical aid rather than the unaided eye.",
+    "binoculars": "A tiny hazy or star-like point; it may be difficult to distinguish from surrounding stars.",
+    "telescope": "A small disk or compact patch. Internal structure varies by object and may require more magnification and steadier air."
+  },
+  "M107": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M86": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M26": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "M73": {
+    "eye": "A small grouping or misty patch; the brightest members of some large clusters can be seen individually.",
+    "binoculars": "A group of individual points of light, with fainter members sometimes blending into a glow. Large groups benefit from the wide view.",
+    "telescope": "A richer field of individual stars. Low magnification helps keep larger clusters in one view."
+  },
+  "NGC 2403": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M66": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M72": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M43": {
+    "eye": "A faint cloudy patch, if visible. Photographic colors and fine detail are not a realistic naked-eye expectation.",
+    "binoculars": "A faint, usually pale or gray glow. Dark adaptation and a darker sky help reveal its outline.",
+    "telescope": "A pale glow with subtle shape or structure under good conditions. Extended photographic colors and fine detail may be much less apparent visually."
+  },
+  "M87": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M85": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M70": {
+    "eye": "A faint, compact hazy spot; individual cluster stars are not resolved by eye.",
+    "binoculars": "A small, round fuzzy glow, often brighter toward the middle.",
+    "telescope": "A concentrated ball of light. Brighter examples may show some outer stars under good conditions; much of the cluster can remain unresolved."
+  },
+  "M96": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M105": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M106": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M77": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M74": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M65": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M100": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "NGC 7331": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M90": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M59": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "NGC 4565": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M95": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M84": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M99": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M109": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M97": {
+    "eye": "A very faint compact patch, generally requiring optical aid rather than the unaided eye.",
+    "binoculars": "A tiny hazy or star-like point; it may be difficult to distinguish from surrounding stars.",
+    "telescope": "A small disk or compact patch. Internal structure varies by object and may require more magnification and steadier air."
+  },
+  "M108": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M89": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M76": {
+    "eye": "A very faint compact patch, generally requiring optical aid rather than the unaided eye.",
+    "binoculars": "A tiny hazy or star-like point; it may be difficult to distinguish from surrounding stars.",
+    "telescope": "A small disk or compact patch. Internal structure varies by object and may require more magnification and steadier air."
+  },
+  "M61": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M58": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M88": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M102": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M98": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "M91": {
+    "eye": "A faint, diffuse patch, if visible at all; no individual stars or spiral structure are expected.",
+    "binoculars": "One or more faint gray patches, often with a brighter center. Fine spiral detail is generally out of reach.",
+    "telescope": "A dim gray patch or elongated glow, sometimes with a brighter nucleus. Shape and contrast are subtler than in photographs."
+  },
+  "Moon": {
+    "eye": "A bright disk or crescent with dark lunar seas visible to the eye; the outline follows the Moon's phase.",
+    "binoculars": "Dark lunar seas, larger craters and a rough-looking boundary between the lit and unlit parts. Hold the binoculars steady.",
+    "telescope": "Craters, mountain shadows and other surface detail. Relief stands out near the boundary between day and night; a full Moon looks flatter."
+  },
+  "Mercury": {
+    "eye": "A star-like point, usually low in the twilight. Its disk and phase need a telescope.",
+    "binoculars": "A small, star-like point in the twilight; ordinary binoculars do not reveal surface detail.",
+    "telescope": "A tiny disk with a changing phase. Its low altitude and atmospheric shimmer often make detail difficult."
+  },
+  "Venus": {
+    "eye": "A very bright, star-like point. Its phase is not resolved by the unaided eye.",
+    "binoculars": "A very bright point; ordinary binoculars do not provide a detailed view of its disk.",
+    "telescope": "A small, bright disk showing a phase that changes over time. The cloud-covered planet does not reveal its surface."
+  },
+  "Mars": {
+    "eye": "A reddish point of light; surface features are not visible to the unaided eye.",
+    "binoculars": "A reddish, star-like point. Ordinary binoculars do not reveal surface markings.",
+    "telescope": "A small reddish disk. Surface markings are difficult and depend strongly on Mars's distance, magnification and steady air."
+  },
+  "Jupiter": {
+    "eye": "A bright, usually steady point of light. The disk, cloud belts and moons need optical aid.",
+    "binoculars": "A bright point with some of its four large moons sometimes visible as tiny points beside it. Steady support helps; moons can be hidden or lost in glare.",
+    "telescope": "A small disk; its main cloud belts and some of the four large moons may be visible. Detail depends on magnification and steady air."
+  },
+  "Saturn": {
+    "eye": "A star-like point. Its rings cannot be resolved by the unaided eye.",
+    "binoculars": "A star-like point; ordinary 10×50 binoculars generally do not resolve the rings.",
+    "telescope": "A small disk with a ring system whose apparent width changes with viewing angle. Favorable magnification and steady air make a difference."
+  },
+  "Uranus": {
+    "eye": "An extremely faint, star-like point, if it is within reach at all; precise identification is essential.",
+    "binoculars": "An extremely faint, star-like point, if it is within reach at all; precise identification is essential.",
+    "telescope": "A very small, faint disk that may still look star-like at low magnification. Do not expect resolved atmospheric detail."
+  },
+  "Neptune": {
+    "eye": "An extremely faint, star-like point, if it is within reach at all; precise identification is essential.",
+    "binoculars": "An extremely faint, star-like point, if it is within reach at all; precise identification is essential.",
+    "telescope": "A very small, faint disk that may still look star-like at low magnification. Do not expect resolved atmospheric detail."
+  },
+  "Star": {
+    "eye": "A point of light, rather than a visible stellar disk. Brightness and subtle color help distinguish it from neighboring stars.",
+    "binoculars": "A point of light, rather than a visible stellar disk. Brightness and subtle color help distinguish it from neighboring stars.",
+    "telescope": "A point of light, rather than a visible stellar disk. Brightness and subtle color help distinguish it from neighboring stars."
+  }
+}
