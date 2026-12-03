@@ -29,13 +29,6 @@ class ObservatorySmokeTest {
                 if (!ready) Thread.sleep(100)
             }
             assertTrue("Offline plan did not finish",ready)
-            fun screenshot(name: String) {
-                val bitmap=instrumentation.uiAutomation.takeScreenshot() ?: return
-                val directory=context.getExternalFilesDir("screenshots")!!; directory.mkdirs()
-                java.io.File(directory,"$name.png").outputStream().use { bitmap.compress(android.graphics.Bitmap.CompressFormat.PNG,100,it) }
-                bitmap.recycle()
-            }
-            screenshot("plan")
             click("Sky map")
             var chartReady=false; val chartDeadline=System.currentTimeMillis()+10000
             while (!chartReady && System.currentTimeMillis()<chartDeadline) {
@@ -43,11 +36,9 @@ class ObservatorySmokeTest {
                 if (!chartReady) Thread.sleep(100)
             }
             assertTrue("Native chart did not receive a frame",chartReady)
-            screenshot("sky-map")
             click("Targets")
             instrumentation.runOnMainSync { assertTrue(views(activity.window.decorView).filterIsInstance<TextView>().any { it.text.toString()=="● Tonight’s best" }) }
             click("Red light")
-            screenshot("red-light-targets")
             assertTrue(context.getSharedPreferences("observatory",0).getBoolean("red",false))
         } finally { instrumentation.runOnMainSync { activity.finish() } }
     }
